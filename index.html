@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林晨 - 前端开发学习者 / AI 辅助开发实践者" />
+  <title>林晨 · 前端开发学习者</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__brand">林晨</a>
+      <nav class="navbar__nav" aria-label="主导航">
+        <a href="#about">简介</a>
+        <a href="#skills">能力</a>
+        <a href="#experience">经历</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换深色/浅色模式">
+        <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== 首屏 Hero ========== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__name">林晨</h1>
+          <p class="hero__title">前端开发学习者 / AI 辅助开发实践者</p>
+          <p class="hero__tagline">
+            关注 Web 应用、数据可视化和 AI 工具协作，希望用技术解决真实问题。
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">联系我</a>
+            <a href="#projects" class="btn btn--outline">查看项目</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 个人简介 ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title">个人简介</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              关注 Web 应用、数据可视化和 AI 工具协作，希望用技术解决真实问题。
+              持续学习前端开发与 Python 编程，注重代码规范与工程实践。
+            </p>
+            <p>
+              整理 AI 编程工具使用笔记，探索人机协作的高效开发方式。
+              相信好的工具能让开发者专注于创造性的工作。
+            </p>
+          </div>
+          <div class="about__meta">
+            <div class="about__stat">
+              <span class="about__stat-number">1+</span>
+              <span class="about__stat-label">年学习</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number">5+</span>
+              <span class="about__stat-label">练习项目</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number">20+</span>
+              <span class="about__stat-label">学习笔记</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 核心能力 ========== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title">核心能力</h2>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">HTML</h3>
+            <p class="skill-card__desc">语义化标签 / 无障碍 / 页面结构</p>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">CSS</h3>
+            <p class="skill-card__desc">Flexbox / Grid / 响应式设计 / 主题变量</p>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">JavaScript</h3>
+            <p class="skill-card__desc">ES6+ / DOM 操作 / 异步编程 / 数据可视化</p>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">Python</h3>
+            <p class="skill-card__desc">基础语法 / 数据处理 / 自动化脚本</p>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">Git</h3>
+            <p class="skill-card__desc">版本控制 / 分支管理 / 协作工作流</p>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-card__title">AI 编程工具</h3>
+            <p class="skill-card__desc">需求拆解 / 代码生成 / 调试辅助 / 提示词工程</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 经历时间线 ========== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__title">工作经历</h2>
+        <div class="timeline">
+
+          <div class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__period">2025.09 - 至今</div>
+              <h3 class="timeline__role">Web 前端学习与实践</h3>
+              <p class="timeline__company">自主学习</p>
+              <ul class="timeline__bullets">
+                <li>完成静态页面、数据看板和交互组件的开发练习</li>
+                <li>使用 HTML / CSS / JavaScript 实现响应式布局与数据可视化</li>
+                <li>通过项目实践巩固前端基础知识体系</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__period">2025.03 - 2025.08</div>
+              <h3 class="timeline__role">AI 辅助开发探索</h3>
+              <p class="timeline__company">自主学习</p>
+              <ul class="timeline__bullets">
+                <li>整理 AI 编程工具使用笔记，积累提示词和最佳实践</li>
+                <li>尝试用 AI 辅助完成需求拆解、代码生成和调试</li>
+                <li>探索人机协作的高效开发工作流</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 项目经验 ========== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2 class="section__title">项目经验</h2>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">阅读数据看板</h3>
+              <span class="project-card__tag">可视化</span>
+            </div>
+            <p class="project-card__desc">
+              用 CSV 数据生成阅读统计页面，展示阅读时长、书籍分类和趋势图表。
+              练习数据获取、清洗与前端可视化呈现。
+            </p>
+            <div class="project-card__tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>CSV</span>
+            </div>
+            <a href="#" class="project-card__link">查看详情 →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">AI 小工具合集</h3>
+              <span class="project-card__tag">工具</span>
+            </div>
+            <p class="project-card__desc">
+              整理常用提示词、自动化脚本和 AI 辅助开发技巧。
+              帮助自己和他人更高效地使用 AI 编程工具。
+            </p>
+            <div class="project-card__tech">
+              <span>Python</span><span>Prompt Engineering</span><span>Git</span>
+            </div>
+            <a href="#" class="project-card__link">查看详情 →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 联系 ========== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <h2 class="section__title">联系我</h2>
+        <div class="contact">
+          <div class="contact__info">
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">📧</span>
+              <span>linchen@example.com</span>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">🐙</span>
+              <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">github.com/example</a>
+            </div>
+          </div>
+          <form class="contact__form" novalidate>
+            <div class="form-group">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" placeholder="你的姓名" />
+            </div>
+            <div class="form-group">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="message">留言</label>
+              <textarea id="message" name="message" rows="4" placeholder="说点什么…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" disabled>
+              发送（演示效果）
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>&copy; 2025 林晨. 使用纯 HTML / CSS / JavaScript 构建.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
